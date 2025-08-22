@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harmoniq Song Suggester 🎵</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>🎶 Harmoniq Song Suggester</h1>
+      <p class="subtitle">Discover perfect songs for your mood and genre</p>
+    </header>
+
+    <main class="main-content">
+      <div class="controls">
+        <div class="input-group">
+          <label for="genre">Music Genre:</label>
+          <select id="genre" class="select-input">
+            <option value="pop">Pop</option>
+            <option value="rock">Rock</option>
+            <option value="hip hop">Hip-Hop</option>
+            <option value="jazz">Jazz</option>
+            <option value="classical">Classical</option>
+            <option value="lofi">Lo-fi</option>
+            <option value="electronic">Electronic</option>
+            <option value="indie">Indie</option>
+            <option value="r&b">R&B</option>
+            <option value="country">Country</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label for="mood">Mood:</label>
+          <select id="mood" class="select-input">
+            <option value="happy">Happy 😊</option>
+            <option value="sad">Sad 😢</option>
+            <option value="energetic">Energetic ⚡</option>
+            <option value="chill">Chill 😌</option>
+            <option value="romantic">Romantic 💖</option>
+            <option value="focused">Focused 🎯</option>
+            <option value="party">Party 🎉</option>
+            <option value="relaxed">Relaxed 🌊</option>
+            <option value="motivational">Motivational 💪</option>
+          </select>
+        </div>
+
+        <button id="suggestBtn" class="suggest-btn">
+          <span class="btn-text">Suggest Songs</span>
+          <span class="btn-loader" style="display: none;">⏳ Loading...</span>
+        </button>
+      </div>
+
+      <div class="results">
+        <div id="status" class="status"></div>
+        <div id="song-list" class="song-list"></div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>Powered by Last.fm API • Made with ❤️ for music lovers</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
